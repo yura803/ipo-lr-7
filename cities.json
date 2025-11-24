@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Москва",
+    "country": "Россия",
+    "is_big": true,
+    "people_count": 12600000
+  },
+  {
+    "id": 2,
+    "name": "Санкт-Петербург",
+    "country": "Россия",
+    "is_big": true,
+    "people_count": 5400000
+  },
+  {
+    "id": 3,
+    "name": "Новосибирск",
+    "country": "Россия",
+    "is_big": true,
+    "people_count": 1620000
+  },
+  {
+    "id": 4,
+    "name": "Берлин",
+    "country": "Германия",
+    "is_big": true,
+    "people_count": 3700000
+  },
+  {
+    "id": 5,
+    "name": "Париж",
+    "country": "Франция",
+    "is_big": true,
+    "people_count": 2100000
+  },
+  {
+    "id": 6,
+    "name": "Москва",
+    "country": "Россия",
+    "is_big": true,
+    "people_count": 12600000
+  }
+]
